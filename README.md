@@ -25,7 +25,7 @@ A web application that connects volunteers with emergency response organizations
 pip install -r requirements.txt
 
 # Initialize database
-python init_db.py
+python -m scripts.init_db
 
 # Start application
 python app.py
@@ -67,7 +67,7 @@ Volunteer:    john.doe@email.com / volunteer123!
 ```
 ├── app.py              # Main application
 ├── config.py           # Configuration
-├── init_db.py          # Database setup
+├── scripts/init_db.py          # Database setup
 ├── routes/             # API endpoints
 ├── models/             # Database models
 ├── templates/          # HTML pages
@@ -129,3 +129,7 @@ Core tables: `users`, `emergency_requests`, `skills`, `categories`, `user_skills
 ---
 
 **Emergency Link** - Connecting communities in times of need
+
+## File organization
+
+Database initialization is a maintenance command in `scripts/init_db.py`; run `python -m scripts.init_db` from the repository root. Routes, models, utilities, templates and static assets retain their own folders.

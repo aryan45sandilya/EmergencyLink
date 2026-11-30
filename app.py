@@ -133,7 +133,7 @@ if __name__ == '__main__':
     print("🚀 Starting Citizen Skill Volunteering & Emergency Response Platform")
     print(f"📍 Server running on {Config.HOST}:{port}")
     print("🔧 Debug mode:", Config.DEBUG)
-    print("💡 To initialize database, run: python init_db.py")
+    print("💡 To initialize database, run: python -m scripts.init_db")
     
     app.run(
         host=Config.HOST,
