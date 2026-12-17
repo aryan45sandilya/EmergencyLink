@@ -133,3 +133,7 @@ Core tables: `users`, `emergency_requests`, `skills`, `categories`, `user_skills
 ## File organization
 
 Database initialization is a maintenance command in `scripts/init_db.py`; run `python -m scripts.init_db` from the repository root. Routes, models, utilities, templates and static assets retain their own folders.
+
+## Walkthrough and local checks
+
+Use the demo accounts and sample data when verifying the organization-to-volunteer flow. See the [code walkthrough](docs/request-applications.md) and [local verification guide](docs/request-applications-checks.md).
