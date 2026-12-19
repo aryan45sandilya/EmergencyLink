@@ -137,3 +137,9 @@ Database initialization is a maintenance command in `scripts/init_db.py`; run `p
 ## Walkthrough and local checks
 
 Use the demo accounts and sample data when verifying the organization-to-volunteer flow. See the [code walkthrough](docs/request-applications.md) and [local verification guide](docs/request-applications-checks.md).
+
+## Local configuration checklist
+
+The local configuration uses `database.db` as its SQLite path and reads `FLASK_HOST`, `FLASK_PORT`, and `FLASK_DEBUG`. Review the host setting before starting a demo on a shared network. Set `FLASK_HOST=127.0.0.1` for a local-only session. Keep local seed accounts and throwaway data separate from any hosted instance.
+
+See [configuration](config.py) for the actual defaults and the [initialization script](scripts/init_db.py) for what the demo adds.
